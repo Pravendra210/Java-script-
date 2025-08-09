@@ -1,0 +1,17 @@
+class Vehicle {
+    constructor(make, model) {
+        this.make = make;
+        this.model = model;
+    }
+    start() {
+        return `${this.model} is a car from ${this.make}`;
+    }
+}
+class Car extends Vehicle {
+    drive() {
+        return `${this.make} : this is an example of inheritance`
+    }
+}
+let myCar = new Car("Toyota", "Corolla");
+console.log(myCar.start());
+console.log(myCar.drive());
