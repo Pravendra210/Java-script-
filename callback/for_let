@@ -1,0 +1,5 @@
+console.log(age);
+let age = 35;
+//not call before declared
+//hosting can be done in two methods only
+//one using var declaretion and second is function decleration
